@@ -1,0 +1,24 @@
+pipeline{
+    agent any
+    stages{
+        stage('Build'){
+            steps{
+                echo 'build completed successfully'
+            }
+        }
+        stage('Test'){
+            steps{
+                echo 'Testing completed'
+            }
+        stage('Package'){
+            steps{
+                echo 'Packaging completed'
+            }
+        }
+        stage('Deploy'){
+            steps{
+                echo 'Deploying Completed'
+            }
+        }
+    }
+}
